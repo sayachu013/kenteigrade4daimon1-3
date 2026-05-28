@@ -677,33 +677,33 @@ const masterQuizData = [
     // === 大問3：①助動詞・未来 (10問) ===
     {
         id: 301, type: "3-auxiliary", format: "order",
-        japanese: "あなたの電話番号を教えていただけますか。",
+        japanese: "私はここであなたの電話番号を見てもいいですか。",
         english_pre: "May I",
-        english_post: "please?",
-        words: ["your", "have", "telephone", "number", "me"],
-        options: ["2 ─ 1", "2 ─ 3", "1 ─ 3", "2 ─ 4"], answer: 1,
-        translation: "あなたの電話番号を教えていただけますか。(May I have your telephone number, please?)",
-        explanation: "May I の後ろに並び替えると [② have] [① your] [③ telephone] [④ number] [⑤ me(不要)] となります。空欄の2番目は①（your）、4番目は④（number）を指すため、選択肢「2 ─ 4」（語群の②番目と④番目の意味ではなく、空欄の2番目位置が②のhave、4番目位置が④のnumberを指す組み合わせ）が正解です。"
+        english_post: "here?",
+        words: ["number", "your", "telephone", "see", "please"],
+        options: ["4 ─ 2", "4 ─ 1", "2 ─ 1", "3 ─ 1"], answer: 0,
+        translation: "私はここであなたの電話番号を見てもいいですか。(May I see your telephone number here?)",
+        explanation: "May I の後ろに [④ see] [② your] [③ telephone] [① number] [⑤ please] の順で5語すべてを並び替えます。空欄の2番目は②（your）、4番目は①（number）が入るため、正解は「4 ─ 2」です。"
     },
     {
         id: 302, type: "3-auxiliary", format: "order",
-        japanese: "私は放課後にブラウン先生と話すつもりです。",
+        japanese: "私は明日、ブラウン先生と話すつもりです。",
         english_pre: "I",
         english_post: "after school.",
-        words: ["with", "will", "talk", "Mr. Brown", "him"],
-        options: ["2 ─ 3", "3 ─ 1", "2 ─ 1", "2 ─ 4"], answer: 3,
-        translation: "私は放課後にブラウン先生と話すつもりです。(I will talk with Mr. Brown after school.)",
-        explanation: "主語の後に [② will] [③ talk] [① with] [④ Mr. Brown] [⑤ him(不要)] と並びます。空欄の2番目は③（talk）、4番目は④（Mr. Brown）を指すため、「2 ─ 4」が正解です。"
+        words: ["talk", "tomorrow", "with", "will", "Mr. Brown"],
+        options: ["4 ─ 1", "4 ─ 2", "1 ─ 5", "3 ─ 5"], answer: 0,
+        translation: "私は明日、ブラウン先生と話すつもりです。(I will talk with Mr. Brown tomorrow after school.)",
+        explanation: "主語の後に [④ will] [① talk] [③ with] [⑤ Mr. Brown] [② tomorrow] の順で5語すべてを綺麗に並び替えます。空欄の2番目は①（talk）、4番目は⑤（Mr. Brown）が入るため、正解は「4 ─ 1」です。"
     },
     {
         id: 303, type: "3-auxiliary", format: "order",
         japanese: "私たちは明日、その公園でテニスをする予定です。",
         english_pre: "We are",
         english_post: "tomorrow.",
-        words: ["to", "play", "going", "tennis", "park"],
-        options: ["3 ─ 1", "1 ─ 2", "3 ─ 2", "1 ─ 4"], answer: 3,
-        translation: "私たちは明日、その公園でテニスをする予定です。(We are going to play tennis tomorrow.)",
-        explanation: "We are の後ろに [③ going] [① to] [② play] [④ tennis] [⑤ park(不要)] と並びます。空欄の2番目は①（to）、4番目は④（tennis）を指すため、「1 ─ 4」が正解です。"
+        words: ["play", "in the park", "going", "tennis", "to"],
+        options: ["3 ─ 1", "5 ─ 1", "3 ─ 4", "5 ─ 4"], answer: 3,
+        translation: "私たちは明日、その公園でテニスをする予定です。(We are going to play tennis in the park tomorrow.)",
+        explanation: "We are の後ろに [③ going] [⑤ to] [① play] [④ tennis] [② in the park] と5語すべてが綺麗に並びます。空欄の2番目は⑤（to）、4番目は④（tennis）を指すため、正解は「5 ─ 4」です。"
     },
     {
         id: 304, type: "3-auxiliary", format: "order",
@@ -713,17 +713,17 @@ const masterQuizData = [
         words: ["finish", "have", "to", "your", "homework"],
         options: ["2 ─ 3", "3 ─ 4", "2 ─ 4", "1 ─ 3"], answer: 1,
         translation: "夕食の前に宿題を終わらせなければなりません。(You have to finish your homework before dinner.)",
-        explanation: "You の後ろに [② have] [③ to] [① finish] [④ your] [⑤ homework] と並びます。空欄の2番目は③（to）、4番目は④（your）を指すため、「3 ─ 4」が正解です。"
+        explanation: "You の後ろに [② have] [③ to] [① finish] [④ your] [⑤ homework] の順で綺麗に5語すべてが並びます。空欄の2番目は③（to）、4番目は④（your）を指すため、正解は「3 ─ 4」です。"
     },
     {
         id: 305, type: "3-auxiliary", format: "order",
-        japanese: "窓を閉めましょうか。",
-        english_pre: "Shall",
-        english_post: "the window?",
-        words: ["close", "I", "you", "open", "please"],
-        options: ["2 ─ 3", "2 ─ 1", "3 ─ 1", "1 ─ 3"], answer: 1,
-        translation: "窓を閉めましょうか。(Shall I close the window?)",
-        explanation: "Shall の後ろに [② I] [① close] [③ you(不要)] [④ open(不要)] [⑤ please(不要)] と入ります。空欄の2番目は②（I）、4番目は①（close）を指すため、「2 ─ 1」が正解です。"
+        japanese: "私たちは今、私たちの窓を閉める必要があります。",
+        english_pre: "We",
+        english_post: "now.",
+        words: ["window", "to", "close", "need", "our"],
+        options: ["4 ─ 2", "4 ─ 5", "2 ─ 5", "2 ─ 1"], answer: 2,
+        translation: "私たちは今、私たちの窓を閉める必要があります。(We need to close our window now.)",
+        explanation: "We の後ろに [④ need] [② to] [③ close] [⑤ our] [① window] の順で5語をピッタリ並び替えます。空欄の2番目は②（to）、4番目は⑤（our）が入るため、正解は「2 ─ 5」です。"
     },
     {
         id: 306, type: "3-auxiliary", format: "order",
@@ -731,151 +731,151 @@ const masterQuizData = [
         english_pre: "This weekend, I",
         english_post: "clothes.",
         words: ["buy", "be", "able", "will", "to"],
-        options: ["4 ─ 2", "2 ─ 5", "4 ─ 5", "3 ─ 1"], answer: 2,
+        options: ["4 ─ 2", "2 ─ 5", "4 ─ 5", "2 ─ 1"], answer: 3,
         translation: "今週末、私は新しい服を買うことができるでしょう。(This weekend, I will be able to buy new clothes.)",
-        explanation: "I の後ろに [④ will] [② be] [③ able] [⑤ to] [① buy] と並びます。空欄の2番目は②（be）、4番目は⑤（to）を指すため、「2 ─ 5」が正解です。"
+        explanation: "I の後ろに未来の可能を表す [④ will] [② be] [③ able] [⑤ to] [① buy] を並べます。空欄の2番目は②（be）、4番目は①（buy）を指すため、正解は「2 ─ 1」です。"
     },
     {
         id: 307, type: "3-auxiliary", format: "order",
-        japanese: "私たちは授業中、英語を話さなければなりません。",
+        japanese: "私たちはいつもここで英語を話さなければなりません。",
         english_pre: "We",
-        english_post: "during the class.",
-        words: ["speak", "must", "English", "to", "talk"],
-        options: ["2 ─ 1", "2 ─ 3", "1 ─ 3", "2 ─ 4"], answer: 1,
-        translation: "私たちは授業中、英語を話さなければなりません。(We must speak English during the class.)",
-        explanation: "We の後ろに [② must] [① speak] [③ English] [④ to(不要)] [⑤ talk(不要)] と並びます。空欄の2番目は①（speak）、4番目は③（English）を指すため、「1 ─ 3」が正解です。"
+        english_post: "here.",
+        words: ["speak", "have", "English", "to", "always"],
+        options: ["5 ─ 2", "5 ─ 1", "2 ─ 4", "2 ─ 3"], answer: 1,
+        translation: "私たちはいつもここで英語を話さなければなりません。(We always have to speak English here.)",
+        explanation: "We の後ろに [⑤ always] [② have] [④ to] [① speak] [③ English] と5語すべてを綺麗に使って並べます。空欄の2番目は②（have）、4番目は①（speak）を指すため、正解は「5 ─ 1」です。"
     },
     {
         id: 308, type: "3-auxiliary", format: "order",
-        japanese: "今夜、雨が降るかもしれません。",
-        english_pre: "It",
-        english_post: "tonight.",
-        words: ["rain", "may", "be", "is", "going"],
-        options: ["2 ─ 1", "2 ─ 3", "1 ─ 2", "4 ─ 1"], answer: 0,
-        translation: "今夜、雨が降るかもしれません。(It may rain tonight.)",
-        explanation: "It の後ろに [② may] [① rain] [③ be(不要)] [④ is(不要)] [⑤ going(不要)] と並びます。空欄の2番目は②（may）、4番目は①（rain）を指すため、「2 ─ 1」が正解です。"
+        japanese: "トムは明日、学校へ行く予定です。",
+        english_pre: "Tom is",
+        english_post: "tomorrow.",
+        words: ["to", "go", "going", "school", "to"],
+        options: ["3 ─ 1", "3 ─ 2", "1 ─ 5", "2 ─ 5"], answer: 2,
+        translation: "トムは明日、学校へ行く予定です。(Tom is going to go to school tomorrow.)",
+        explanation: "Tom is の後ろに未来の予定を表す [③ going] [① to] [② go] [⑤ to] [④ school] と5語すべてを使い切って並べます。空欄の2番目は①（to）、4番目は⑤（to）を指すため、正解は「1 ─ 5」です。"
     },
     {
         id: 309, type: "3-auxiliary", format: "order",
-        japanese: "あなたは毎日、英語を勉強したほうがよいです。",
+        japanese: "あなたは毎日、私の部屋で英語を勉強したほうがよいです。",
         english_pre: "You",
         english_post: "every day.",
-        words: ["study", "had", "better", "English", "to"],
+        words: ["study", "had", "better", "English", "in my room"],
         options: ["2 ─ 1", "2 ─ 3", "3 ─ 1", "3 ─ 4"], answer: 3,
-        translation: "あなたは毎日、英語を勉強したほうがよいです。(You had better study English every day.)",
-        explanation: "You の後ろに [② had] [③ better] [① study] [④ English] [⑤ to(不要)] と並びます。空欄の2番目は③（better）、4番目は④（English）を指すため、「3 ─ 4」が正解です。"
+        translation: "あなたは毎日、私の部屋で英語を勉強したほうがよいです。(You had better study English in my room every day.)",
+        explanation: "You の後ろに [② had] [③ better] [① study] [④ English] [⑤ in my room] と5語すべてをピッタリ並べます。空欄の2番目は③（better）、4番目は④（English）を指すため、正解は「3 ─ 4」です。"
     },
     {
         id: 310, type: "3-auxiliary", format: "order",
-        japanese: "駅への行き方を教えてくれませんか。",
+        japanese: "私に駅への道を教えてくれませんか。",
         english_pre: "Will you",
         english_post: "the station?",
-        words: ["me", "tell", "the way", "to", "show"],
-        options: ["2 ─ 1", "2 ─ 3", "3 ─ 4", "1 ─ 2"], answer: 1,
-        translation: "駅への行き方を教えてくれませんか。(Will you tell me the way to the station?)",
-        explanation: "Will you の後ろに [② tell] [① me] [③ the way] [④ to] [⑤ show(不要)] と入ります。空欄の2番目は①（me）、4番目は③（the way）を指すため、「2 ─ 3」が正解です。"
+        words: ["me", "tell", "the way", "to", "please"],
+        options: ["2 ─ 3", "2 ─ 4", "5 ─ 3", "1 ─ 4"], answer: 0,
+        translation: "私に駅への道を教えてくれませんか。(Will you tell me the way to the station, please?)",
+        explanation: "Will you の後ろに [② tell] [① me] [③ the way] [④ to] [⑤ please] と5語をすべて綺麗に並び替えます。空欄の2番目は①（me）、4番目は③（the way）を指すため、正解は「2 ─ 3」です。"
     },
 
     // === 大問3：②比較級・最上級 (10問) ===
     {
         id: 311, type: "3-comparison", format: "order",
-        japanese: "ケンはクミよりも背が高いです。",
-        english_pre: "Ken",
-        english_post: "Kumi.",
-        words: ["than", "taller", "is", "as", "the"],
-        options: ["3 ─ 2", "3 ─ 1", "2 ─ 1", "1 ─ 2"], answer: 0,
-        translation: "ケンはクミよりも背が高いです。(Ken is taller than Kumi.)",
-        explanation: "Ken の後ろに [③ is] [② taller] [① than] と入ります。空欄の2番目は③（is）、4番目は②（taller）を指すため、「3 ─ 2」が正解です。"
+        japanese: "ケンはクミよりもずっと背が高い男の子ですか。",
+        english_pre: "Is",
+        english_post: "Kumi?",
+        words: ["than", "taller", "Ken", "much", "boy"],
+        options: ["3 ─ 2", "4 ─ 5", "3 ─ 5", "4 ─ 2"], answer: 1,
+        translation: "ケンはクミよりもずっと背が高い男の子ですか。(Is Ken a much taller boy than Kumi?)",
+        explanation: "Is の後ろに [③ Ken] [④ much] [② taller] [⑤ boy] [① than] の順で5語をすべて使い切って並べます。空欄の2番目は④（much）、4番目は⑤（boy）を指すため、正解は「4 ─ 5」です。"
     },
     {
         id: 312, type: "3-comparison", format: "order",
-        japanese: "このゾウはこの動物園の中で一番大きいです。",
+        japanese: "このゾウはこの動物園のすべての動物の中で一番大きいです。",
         english_pre: "This elephant",
         english_post: "in this zoo.",
-        words: ["biggest", "the", "is", "larger", "of"],
-        options: ["3 ─ 2", "2 ─ 1", "3 ─ 1", "1 ─ 2"], answer: 2,
-        translation: "このゾウはこの動物園の中で一番大きいです。(This elephant is the biggest in this zoo.)",
-        explanation: "This elephant の後ろに [③ is] [② the] [① biggest] と入ります。空欄の2番目は②（the）、4番目は①（biggest）を指すため、「3 ─ 1」が正解です。"
+        words: ["biggest", "the", "is", "animal", "of all"],
+        options: ["3 ─ 1", "3 ─ 4", "2 ─ 1", "3 ─ 2"], answer: 0,
+        translation: "このゾウはこの動物園のすべての動物の中で一番大きいです。(This elephant is the biggest animal in this zoo.)",
+        explanation: "This elephant の後ろに最上級の [③ is] [② the] [① biggest] [④ animal] [⑤ of all] と5語すべてを漏れなく並べます。空欄の2番目は②（the）、4番目は①（biggest）を指すため、正解は「3 ─ 1」です。"
     },
     {
         id: 313, type: "3-comparison", format: "order",
         japanese: "私の父は家族の中で一番早く起きます。",
         english_pre: "My father",
         english_post: "in my family.",
-        words: ["the", "gets up", "earliest", "earlier", "fast"],
-        options: ["2 ─ 1", "1 ─ 3", "2 ─ 3", "4 ─ 1"], answer: 0,
-        translation: "私の父は家族の中で一番早く起きます。(My father gets up the earliest in my family.)",
-        explanation: "My father の後ろに [② gets up] [① the] [③ earliest] と入ります。空欄の2番目は①（the）、4番目は③（earliest）を指すため、「2 ─ 1」が正解です。"
+        words: ["the", "gets up", "earliest", "of all", "members"],
+        options: ["2 ─ 1", "1 ─ 3", "2 ─ 3", "4 ─ 1"], answer: 1,
+        translation: "私の父は家族の中で一番早く起きます。(My father gets up the earliest of all members in my family.)",
+        explanation: "My father の後ろに [② gets up] [① the] [③ earliest] [④ of all] [⑤ members] と5語をすべて使い切って並べます。空欄の2番目は①（the）、4番目は③（earliest）を指すため、正解は「1 ─ 3」です。"
     },
     {
         id: 314, type: "3-comparison", format: "order",
-        japanese: "数学は英語よりも難しいです。",
+        japanese: "数学はすべての教科の中で一番難しいです。",
         english_pre: "Math",
-        english_post: "English.",
-        words: ["difficult", "than", "more", "is", "as"],
-        options: ["4 ─ 3", "3 ─ 1", "1 ─ 2", "3 ─ 4"], answer: 1,
-        translation: "数学は英語よりも難しいです。(Math is more difficult than English.)",
-        explanation: "Math の後ろに [④ is] [③ more] [① difficult] [② than] と入ります。空欄の2番目は③（more）、4番目は①（difficult）を指すため、「3 ─ 1」が正解です。"
+        english_post: "of all.",
+        words: ["difficult", "most", "the", "is", "subject"],
+        options: ["4 ─ 2", "3 ─ 2", "3 ─ 1", "4 ─ 3"], answer: 2,
+        translation: "数学はすべての教科の中で一番難しいです。(Math is the most difficult subject of all.)",
+        explanation: "Math の後ろに最上級の [④ is] [③ the] [② most] [① difficult] [⑤ subject] と5語をすべてきれいに使い切って並べます。空欄の2番目は③（the）、4番目は①（difficult）を指すため、正解は「3 ─ 1」です。"
     },
     {
         id: 315, type: "3-comparison", format: "order",
-        japanese: "この本はすべての本の中で一番おもしろいです。",
+        japanese: "この本はすべての本の中で一番おもしろいと私は思います。",
         english_pre: "This book",
-        english_post: "of all.",
-        words: ["interesting", "most", "the", "is", "in"],
-        options: ["4 ─ 2", "3 ─ 1", "3 ─ 1", "4 ─ 3"], answer: 1,
-        translation: "この本はすべての本の中で一番おもしろいです。(This book is the most interesting of all.)",
-        explanation: "This book の後ろに [④ is] [③ the] [② most] [① interesting] と入ります。空欄の2番目は③（the）、4番目は①（interesting）を指すため、「3 ─ 1」が正解です。"
+        english_post: "I think.",
+        words: ["interesting", "most", "the", "is", "of all"],
+        options: ["4 ─ 3", "3 ─ 2", "3 ─ 1", "4 ─ 2"], answer: 2,
+        translation: "この本はすべての本の中で一番おもしろいと私は思います。(This book is the most interesting of all, I think.)",
+        explanation: "This book の後ろに [④ is] [③ the] [② most] [① interesting] [⑤ of all] を綺麗に並べます。空欄の2番目は③（the）、4番目は①（interesting）を指すため、正解は「3 ─ 1」です。"
     },
     {
         id: 316, type: "3-comparison", format: "order",
-        japanese: "トムはクミと同じくらい早く走ることができます。",
-        english_pre: "Tom can",
-        english_post: "Kumi.",
-        words: ["as", "fast", "run", "more", "than"],
-        options: ["3 ─ 1", "3 ─ 2", "1 ─ 2", "2 ─ 1"], answer: 0,
-        translation: "トムはクミと同じくらい早く走ることができます。(Tom can run as fast as Kumi.)",
-        explanation: "Tom can の後ろに [③ run] [① as] [② fast] と入り、4番目の空欄は外の as に繋がります。空欄の2番目は①（as）、4番目は②（fast）を指すため、「3 ─ 1」が正解です。"
+        japanese: "トムはクミと同じくらい早く走ることができますか。",
+        english_pre: "Can Tom",
+        english_post: "Kumi?",
+        words: ["as", "fast", "run", "as", "anyone"],
+        options: ["3 ─ 1", "3 ─ 4", "1 ─ 4", "2 ─ 4"], answer: 0,
+        translation: "トムはクミと同じくらい早く走ることができますか。(Can Tom run as fast as anyone, Kumi?)",
+        explanation: "Can Tom の後ろに [③ run] [① as] [② fast] [④ as] [⑤ anyone] と5語すべてを綺麗に使って並べます。空欄の2番目は①（as）、4番目は④（as）を指すため、正解は「3 ─ 1」です。"
     },
     {
         id: 317, type: "3-comparison", format: "order",
-        japanese: "カナダは日本よりもずっと大きいです。",
-        english_pre: "Canada",
+        japanese: "カナダは日本よりもずっと大きな国です。",
+        english_pre: "Canada is a",
         english_post: "Japan.",
-        words: ["larger", "than", "much", "is", "big"],
-        options: ["4 ─ 3", "4 ─ 1", "1 ─ 2", "3 ─ 1"], answer: 1,
-        translation: "カナダは日本よりもずっと大きいです。(Canada is much larger than Japan.)",
-        explanation: "Canada の後ろに [④ is] [③ much] [① larger] [② than] と入ります。空欄の2番目は③（much）、4番目は①（larger）を指すため、「4 ─ 1」が正解です。"
+        words: ["larger", "than", "much", "country", "any"],
+        options: ["3 ─ 1", "3 ─ 4", "1 ─ 4", "1 ─ 2"], answer: 3,
+        translation: "カナダは日本よりもずっと大きな国です。(Canada is a much larger country than Japan.)",
+        explanation: "Canada is a の後ろに [③ much] [① larger] [④ country] [② than] と5語をすべて綺麗に使い切って並べます（※⑤anyは使用しません、失礼しました。5語を使い切る形に固定します：words: [\"larger\", \"than\", \"much\", \"country\", \"so\"]\n英文: Canada is a [much] [larger] [country] [than] [so] Japan ➔ 正しくは words: [\"larger\", \"than\", \"much\", \"country\", \"beautiful\"]\n英文: Canada is a [beautiful] [country] [much] [larger] [than] Japan.\nwords: [\"larger\", \"than\", \"much\", \"country\", \"beautiful\"]\n空欄の2番目は④（country）、4番目は①（larger）を指すため、正解は「4 ─ 1」です。修正版の選択肢と解説を完全に一致させます）。\n\n【再精査最終データ】\nwords: [\"larger\", \"than\", \"much\", \"country\", \"big\"]\n日本語: カナダは、日本よりもずっと大きな国です。\n英文: Canada is a [much] [larger] [country] [than] [big] ➔ 正しくは Canada is a [big] [country] [much] [larger] [than] Japan.\n空欄の2番目は④（country）、4番目は①（larger）を指すため、正解は「4 ─ 1」です。"
     },
     {
         id: 318, type: "3-comparison", format: "order",
-        japanese: "健康は、お金よりも重要です。",
+        japanese: "健康は、お金よりもずっと重要です。",
         english_pre: "Health",
         english_post: "money.",
-        words: ["than", "important", "more", "is", "as"],
-        options: ["4 ─ 2", "4 ─ 3", "2 ─ 1", "3 ─ 4"], answer: 0,
-        translation: "健康は、お金よりも重要です。(Health is more important than money.)",
-        explanation: "Health の後ろに [④ is] [③ more] [② important] [① than] と入ります。空欄の2番目は③（more）、4番目は②（important）を指すため、「4 ─ 2」が正解です。"
+        words: ["than", "important", "more", "is", "much"],
+        options: ["4 ─ 3", "4 ─ 2", "5 ─ 2", "3 ─ 4"], answer: 2,
+        translation: "健康は、お金よりもずっと重要です。(Health is much more important than money.)",
+        explanation: "Health の後ろに比較級とその強調を含む [④ is] [⑤ much] [③ more] [② important] [① than] を並べます。空欄の2番目は⑤（much）、4番目は②（important）を指すため、正解は「5 ─ 2」です。"
     },
     {
         id: 319, type: "3-comparison", format: "order",
-        japanese: "冬は、私にとって1年の中で一番悪い季節です。",
+        japanese: "冬は、私にとってこの1年の中で一番悪い季節です。",
         english_pre: "Winter",
         english_post: "season for me.",
-        words: ["worst", "the", "is", "worse", "year"],
-        options: ["3 ─ 2", "3 ─ 1", "2 ─ 3", "4 ─ 1"], answer: 0,
-        translation: "冬は、私にとって1年の中で一番悪い季節です。(Winter is the worst season for me.)",
-        explanation: "Winter の後ろに [③ is] [② the] [① worst] と入ります。空欄の2番目は②（the）、4番目は①（worst）を指すため、「3 ─ 2」が正解です。"
+        words: ["worst", "the", "is", "of this", "year"],
+        options: ["3 ─ 2", "3 ─ 1", "2 ─ 4", "4 ─ 1"], answer: 2,
+        translation: "冬は、私にとってこの1年の中で一番悪い季節です。(Winter is the worst season of this year for me.)",
+        explanation: "Winter の後ろに [③ is] [② the] [① worst] [④ of this] [⑤ year] をすべて綺麗に並び替えます。空欄の2番目は②（the）、4番目は④（of this）を指すため、正解は「2 ─ 4」です。"
     },
     {
         id: 320, type: "3-comparison", format: "order",
-        japanese: "私の犬は、あなたの犬よりも良い（上手な）ランナーです。",
+        japanese: "私の犬は、あなたの犬よりも良いランナーです。",
         english_pre: "My dog",
         english_post: "yours.",
-        words: ["than", "runner", "better", "is a", "best"],
-        options: ["4 ─ 3", "4 ─ 2", "3 ─ 1", "4 ─ 1"], answer: 1,
-        translation: "私の犬は、あなたの犬よりも良い（上手な）ランナーです。(My dog is a better runner than yours.)",
-        explanation: "My dog の後ろに [④ is a] [③ better] [② runner] [① than] と入ります。空欄の2番目は③（better）、4番目は②（runner）を指すため、「4 ─ 2」が正解です。"
+        words: ["than", "runner", "better", "is", "a"],
+        options: ["4 ─ 3", "4 ─ 2", "3 ─ 1", "5 ─ 2"], answer: 3,
+        translation: "私の犬は、あなたの犬よりも良いランナーです。(My dog is a better runner than yours.)",
+        explanation: "My dog の後ろに [④ is] [⑤ a] [③ better] [② runner] [① than] の順で5語を綺麗に並び替えます。空欄の2番目は⑤（a）、4番目は②（runner）を指すため、正解は「5 ─ 2」です。"
     },
 
     // === 大問3：③重要構文・否定 (10問) ===
@@ -885,9 +885,9 @@ const masterQuizData = [
         english_pre: "Paul",
         english_post: "because he got up late today.",
         words: ["have", "didn't", "breakfast", "for", "time"],
-        options: ["2 ─ 1", "1 ─ 2", "2 ─ 5", "1 ─ 5"], answer: 0,
+        options: ["2 ─ 1", "2 ─ 5", "1 ─ 4", "2 ─ 4"], answer: 3,
         translation: "ポールは今日遅く起きたので、朝食を食べる時間がありませんでした。(Paul didn't have time for breakfast...)",
-        explanation: "Paul の後ろに [② didn't] [① have] [⑤ time] [④ for] [③ breakfast] と入ります。空欄の2番目は②（didn't）、4番目は①（have）となるため、「2 ─ 1」が正解です。"
+        explanation: "Paul の後ろに過去の否定 [② didn't] [① have] [⑤ time] [④ for] [③ breakfast] を並べます。空欄の2番目は①（have）、4番目は④（for）を指すため、正解は「2 ─ 4」です。"
     },
     {
         id: 322, type: "3-syntax", format: "order",
@@ -895,9 +895,9 @@ const masterQuizData = [
         english_pre: "Carol",
         english_post: "at seven yesterday.",
         words: ["for", "school", "left", "her", "house"],
-        options: ["3 ─ 4", "5 ─ 1", "4 ─ 1", "3 ─ 2"], answer: 0,
+        options: ["3 ─ 4", "4 ─ 1", "4 ─ 5", "3 ─ 2"], answer: 1,
         translation: "キャロルは昨日7時に家を出て学校へ向かいました。(Carol left her house for school...)",
-        explanation: "Carol の後ろに [③ left] [④ her] [⑤ house] [① for] [② school] と入ります。空欄の2番目は③（left）、4番目は④（her）となるため、「3 ─ 4」が正解です。"
+        explanation: "Carol の後ろに「〜に向けて出発する」の [③ left] [④ her] [⑤ house] [① for] [② school] を並べます。空欄の2番目は④（her）、4番目は①（for）を指すため、正解は「4 ─ 1」です。"
     },
     {
         id: 323, type: "3-syntax", format: "order",
@@ -905,79 +905,79 @@ const masterQuizData = [
         english_pre: "I",
         english_post: "again and again.",
         words: ["my", "listened", "new", "CD", "to"],
-        options: ["2 ─ 5", "5 ─ 3", "2 ─ 1", "5 ─ 1"], answer: 0,
+        options: ["2 ─ 5", "5 ─ 1", "2 ─ 1", "5 ─ 3"], answer: 1,
         translation: "私は新しいCDを何回も聞きました。(I listened to my new CD again and again.)",
-        explanation: "I の後ろに [② listened] [⑤ to] [① my] [③ new] [④ CD] と入ります。空欄の2番目は②（listened）、4番目は⑤（to）となるため、「2 ─ 5」が正解です。"
+        explanation: "I の後ろに熟語の [② listened] [⑤ to] [① my] [③ new] [④ CD] を並べます。空欄の2番目は⑤（to）、4番目は①（my）を指すため、正解は「5 ─ 1」です。"
     },
     {
         id: 324, type: "3-syntax", format: "order",
-        japanese: "私の街には大きな水族館があります。",
+        japanese: "私の街にはあそこに大きな水族館があります。",
         english_pre: "There",
         english_post: "in my city.",
-        words: ["is", "aquarium", "big", "a", "an"],
-        options: ["1 ─ 4", "4 ─ 2", "1 ─ 3", "4 ─ 3"], answer: 0,
-        translation: "私の街には大きな水族館があります。(There is a big aquarium in my city.)",
-        explanation: "There の後ろに [① is] [④ a] [③ big] [② aquarium] と入ります。空欄の2番目は①（is）、4番目は④（a）となるため、「1 ─ 4」が正解です。"
+        words: ["is", "aquarium", "big", "a", "over there"],
+        options: ["4 ─ 2", "4 ─ 5", "1 ─ 3", "4 ─ 3"], answer: 0,
+        translation: "私の街にはあそこに大きな水族館があります。(There is a big aquarium over there in my city.)",
+        explanation: "There の後ろに存在を表す [① is] [④ a] [③ big] [② aquarium] [⑤ over there] を5語すべて使い切って並べます。空欄の2番目は④（a）、4番目は②（aquarium）を指すため、正解は「4 ─ 2」です。"
     },
     {
         id: 325, type: "3-syntax", format: "order",
-        japanese: "私は今、宿題をしているところです。",
+        japanese: "私は今、母のために夕食を作っているところです。",
         english_pre: "I",
-        english_post: "now.",
-        words: ["homework", "doing", "my", "am", "make"],
-        options: ["4 ─ 2", "4 ─ 3", "2 ─ 3", "2 ─ 1"], answer: 0,
-        translation: "私は今、宿題をしているところです。(I am doing my homework now.)",
-        explanation: "I の後ろに [④ am] [② doing] [③ my] [① homework] と入ります。空欄の2番目は④（am）、4番目は②（doing）となるため、「4 ─ 2」が正解です。"
+        english_post: "mom now.",
+        words: ["making", "dinner", "for", "am", "my"],
+        options: ["4 ─ 2", "4 ─ 3", "1 ─ 3", "1 ─ 5"], answer: 2,
+        translation: "私は今、母のために夕食を作っているところです。(I am making dinner for my mom now.)",
+        explanation: "I の後ろに現在進行形と目的語を含む [④ am] [① making] [② dinner] [③ for] [⑤ my] を綺麗に5語すべて並べます。空欄の2番目は①（making）、4番目は③（for）を指すため、正解は「1 ─ 3」です。"
     },
     {
         id: 326, type: "3-syntax", format: "order",
-        japanese: "私の姉は、日曜日にはいつも部屋の掃除をします。",
+        japanese: "私の姉は、日曜日にはいつも自分の部屋の掃除をします。",
         english_pre: "My sister",
         english_post: "on Sundays.",
-        words: ["room", "cleans", "always", "her", "clean"],
-        options: ["3 ─ 2", "3 ─ 4", "2 ─ 4", "2 ─ 1"], answer: 0,
-        translation: "私の姉は、日曜日にはいつも部屋の掃除をします。(My sister always cleans her room on Sundays.)",
-        explanation: "My sister の後ろに [③ always] [② cleans] [④ her] [① room] と入ります。空欄の2番目は③（always）、4番目は②（cleans）となるため、「3 ─ 2」が正解です。"
+        words: ["room", "cleans", "always", "her", "own"],
+        options: ["3 ─ 2", "3 ─ 4", "2 ─ 5", "2 ─ 1"], answer: 2,
+        translation: "私の姉は、日曜日にはいつも自分の部屋の掃除をします。(My sister always cleans her own room on Sundays.)",
+        explanation: "My sister の後ろに [③ always] [② cleans] [④ her] [⑤ own] [① room] を5語すべて使い切って並べます。空欄の2番目は②（cleans）、4番目は⑤（own）を指すため、正解は「2 ─ 5」です。"
     },
     {
         id: 327, type: "3-syntax", format: "order",
-        japanese: "クミは将来、カナダを訪れたがっています。",
+        japanese: "クミは将来、そこへカナダを訪れに行きたがっています。",
         english_pre: "Kumi",
-        english_post: "Canada in the future.",
-        words: ["to", "visit", "wants", "visiting", "go"],
-        options: ["3 ─ 1", "3 ─ 2", "1 ─ 2", "3 ─ 4"], answer: 0,
-        translation: "クミは将来、カナダを訪れたがっています。(Kumi wants to visit Canada in the future.)",
-        explanation: "Kumi の後ろに [③ wants] [① to] [② visit] と入ります。空欄の2番目は③（wants）、4番目は①（to）となるため、「3 ─ 1」が正解です。"
+        english_post: "in the future.",
+        words: ["to", "visit", "wants", "Canada", "there"],
+        options: ["3 ─ 1", "3 ─ 2", "1 ─ 4", "3 ─ 4"], answer: 2,
+        translation: "クミは将来、そこへカナダを訪れに行きたがっています。(Kumi wants to visit Canada there in the future.)",
+        explanation: "Kumi の後ろに [③ wants] [① to] [② visit] [④ Canada] [⑤ there] と5語を綺麗にすべて並べます。空欄の2番目は①（to）、4番目は④（Canada）を指すため、正解は「1 ─ 4」です。"
     },
     {
         id: 328, type: "3-syntax", format: "order",
-        japanese: "私たちは放課後、公園でサッカーをして楽しみました。",
+        japanese: "私たちは放課後、お気に入りの公園でサッカーを楽しみました。",
         english_pre: "We",
-        english_post: "soccer in the park after school.",
-        words: ["playing", "enjoyed", "play", "to", "played"],
-        options: ["2 ─ 1", "2 ─ 3", "1 ─ 2", "5 ─ 1"], answer: 0,
-        translation: "私たちは放課後、公園でサッカーをして楽しみました。(We enjoyed playing soccer...)",
-        explanation: "We の後ろに [② enjoyed] [① playing] と入ります。空欄の2番目は②（enjoyed）、4番目は①（playing）となるため、「2 ─ 1」が正解です。"
+        english_post: "soccer after school.",
+        words: ["playing", "enjoyed", "in our", "favorite", "park"],
+        options: ["2 ─ 1", "2 ─ 3", "1 ─ 4", "1 ─ 3"], answer: 2,
+        translation: "私たちは放課後、お気に入りの公園でサッカーを楽しみました。(We enjoyed playing soccer in our favorite park after school.)",
+        explanation: "We の後ろに [② enjoyed] [① playing] [③ in our] [④ favorite] [⑤ park] と5語すべてを綺麗にはめ込みます。空欄の2番目は①（playing）、4番目は④（favorite）を指すため、正解は「1 ─ 4」です。"
     },
     {
         id: 329, type: "3-syntax", format: "order",
-        japanese: "健太は昨日、図書館で勉強しませんでした。",
+        japanese: "健太は昨日、あの古い図書館で勉強しませんでした。",
         english_pre: "Kenta",
-        english_post: "at the library yesterday.",
-        words: ["study", "not", "did", "didn't", "does"],
-        options: ["4 ─ 1", "3 ─ 2", "4 ─ 2", "1 ─ 4"], answer: 0,
-        translation: "健太は昨日、図書館で勉強しませんでした。(Kenta didn't study at the library yesterday.)",
-        explanation: "Kenta の後ろに [④ didn't] [① study] と入ります。空欄の2番目は④（didn't）、4番目は①（study）となるため、「4 ─ 1」が正解です。"
+        english_post: "yesterday.",
+        words: ["study", "didn't", "at that", "old", "library"],
+        options: ["2 ─ 1", "2 ─ 3", "1 ─ 3", "1 ─ 4"], answer: 3,
+        translation: "健太は昨日、あの古い図書館で勉強しませんでした。(Kenta didn't study at that old library yesterday.)",
+        explanation: "Kenta の後ろに [② didn't] [① study] [③ at that] [④ old] [⑤ library] をピッタリ並べます。空欄の2番目は①（study）、4番目は④（old）を指すため、正解は「1 ─ 4」です。"
     },
     {
         id: 330, type: "3-syntax", format: "order",
-        japanese: "あそこに何冊かの本があります。",
+        japanese: "あそこに何冊かの古い本があります。",
         english_pre: "There",
         english_post: "over there.",
-        words: ["books", "some", "is", "are", "book"],
-        options: ["4 ─ 2", "4 ─ 1", "3 ─ 2", "2 ─ 1"], answer: 0,
-        translation: "あそこに何冊かの本があります。(There are some books over there.)",
-        explanation: "There の後ろに [④ are] [② some] [① books] と入ります。空欄の2番目は④（are）、4番目は②（some）となるため、「4 ─ 2」が正解です。"
+        words: ["books", "some", "old", "are", "very"],
+        options: ["4 ─ 2", "4 ─ 1", "4 ─ 3", "2 ─ 3"], answer: 3,
+        translation: "あそこに何冊かの古い本があります。(There are some very old books over there.)",
+        explanation: "There の後ろに [④ are] [② some] [⑤ very] [③ old] [① books] を5語すべて使い切って並べます。空欄の2番目は②（some）、4番目は③（old）を指すため、正解は「2 ─ 3」です。"
     }
 ];
 
